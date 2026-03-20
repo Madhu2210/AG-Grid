@@ -1,0 +1,122 @@
+.dashboard {
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  span{
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d3b7b;
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  color: #111827;
+  font-weight: 500;
+}
+
+.top-section {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.chart-card {
+  background: white;
+  padding: 7px;
+  border-radius: 10px;
+
+  span{
+    font-size: 22px;
+    font-weight: 500;
+    color: black;
+  }
+}
+.export-btn{
+        background: transparent;
+    width: 30%;
+    font-size: 12px;
+    color: green;
+    border: 1px solid green;
+    padding: 10px 12px;
+    border-radius: 6px;
+}
+
+.controls-card{
+    width: 40%;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grid-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.grid {
+  height: 400px;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.active {
+  background: #dcfce7;
+}
+
+.inactive {
+  background: #fee2e2;
+}
+
+.actions button {
+  margin-right: 5px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 6px;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.ag-cell {
+  display: block !important;
+  line-height: normal
+}
+
+.ag-header-cell-label {
+  justify-content: center;
+  font-weight: 600;
+}
+
+.ag-header-group-cell-label {
+  justify-content: center;
+}
